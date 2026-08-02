@@ -1,34 +1,68 @@
-# PCA-and-K-Means-Clustering
-# Data Clustering & Dimensionality Reduction Tool
+# PCA and K-Means From Scratch
 
-A high-performance C++ implementation of machine learning fundamentals, built entirely from scratch without relying on external third-party math libraries like Eigen or OpenCV. 
+A Python implementation of **Principal Component Analysis (PCA)** and **K-Means Clustering** from scratch using only **NumPy** and **Matplotlib**.
 
 ## Features
-* **Custom Matrix Engine (`Matrix`):** Implements core linear algebra routines including matrix transposition, multiplication, and robust CSV file ingestion.
-* **Principal Component Analysis (`PCA`):** Performs feature extraction, centering, covariance calculation, and eigen-decomposition estimation using power iteration to project high-dimensional data down to lower target axes.
-* **K-Means Clustering (`KMeans`):** Custom unsupervised clustering engine featuring random centroid initialization, Euclidean distance convergence mapping, and iterative cluster assignment.
 
-## Tech Stack
-* **Language:** C++17
-* **Build System:** CMake
+* PCA implemented from scratch
+* K-Means implemented from scratch
+* Automatic data centering
+* Covariance matrix computation
+* Eigenvalue & eigenvector decomposition
+* Explained variance ratio
+* Automatic Elbow Method for selecting the optimal number of clusters
+* Cluster visualization using Matplotlib
 
-## Project Architecture
-```text
-PCA-and-K-Means-Clustering/
-│
-├── include/
-│   ├── Matrix.hpp
-│   ├── PCA.hpp
-│   └── KMeans.hpp
-│
-├── src/
-│   ├── Matrix.cpp
-│   ├── PCA.cpp
-│   ├── KMeans.cpp
-│   └── main.cpp
-│
-├── data/
-│   └── input_dataset.csv
-│
-├── CMakeLists.txt
-└── README.md
+## Workflow
+
+```
+Dataset
+   ↓
+Center Data
+   ↓
+Covariance Matrix
+   ↓
+Eigenvalues & Eigenvectors
+   ↓
+PCA Projection
+   ↓
+K-Means Clustering
+   ↓
+Automatic Elbow Detection
+   ↓
+Cluster Visualization
+```
+
+## Technologies Used
+
+* Python
+* NumPy
+* Matplotlib
+
+## How to Run
+
+```bash
+pip install numpy matplotlib
+python pca_kmeans_from_scratch_auto_elbow.py
+```
+
+## Output
+
+The program displays:
+
+* Explained variance ratio
+* Elbow curve
+* Automatically selected optimal K
+* Final clustered dataset with centroids
+
+## Future Improvements
+
+* K-Means++ initialization
+* Feature standardization
+* Real-world datasets
+* Silhouette Score
+* Interactive visualizations
+
+## Learning Outcomes
+
+This project helped me understand the mathematics and implementation of PCA, covariance matrices, eigenvalues, eigenvectors, dimensionality reduction, K-Means clustering, and the Elbow Method by implementing them from scratch.

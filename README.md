@@ -43,7 +43,7 @@ Cluster Visualization
 
 ```bash
 pip install numpy matplotlib
-python pca_kmeans_from_scratch_auto_elbow.py
+python pcakmeans.py
 ```
 
 ## Output
